@@ -5,3 +5,7 @@ Confirmed It Works On
 SOC: Dimensity 9200+
 GPU: Mali-G715-Immortalis MC11
 Exact Device: vivo V2347 (vivo V40 Pro)
+
+Note: Unofficial Fork, Not Affiliated with Jim Vulkan, Fold Craft Launcher or Mesa
+
+License - MIT
